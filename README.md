@@ -132,8 +132,6 @@ Sorting process
 Final sorted queue
 
 
-
-
 # Project-1
 pip install gradio
 import gradio as gr
