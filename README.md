@@ -130,27 +130,7 @@ Original queue
 Merge Sort visualization
 Sorting process
 Final sorted queue
-Steps to Run (Local)
-1. Clone the Repository
-git clone https://github.com/yourusername/submission-queue-manager.git
-cd submission-queue-manager
-2. Create a Virtual Environment (Optional)
-python -m venv venv
 
-Activate:
-
-Windows
-
-venv\Scripts\activate
-
-Mac/Linux
-
-source venv/bin/activate
-3. Install Dependencies
-pip install -r requirements.txt
-4. Run the Application
-python app.py
-5. Open Browser
 
 
 
