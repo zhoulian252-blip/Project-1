@@ -1,3 +1,159 @@
+Readme:
+Project Title:
+Submission Queue Manager Using Merge Sort Visualization
+
+Chosen Problem:
+This application manages a queue of student assignment submissions. Each submission contains a student ID, submission timestamp, and file name. Whenever a new submission is added, the queue is automatically reordered using Merge Sort so that submissions remain sorted by submission time.
+
+Algorithm Name: Merge Sort
+
+I chose Merge Sort because it is an efficient divide-and-conquer sorting algorithm that performs well when sorting records based on timestamps.
+
+Merge Sort repeatedly splits a list into smaller sublists, sorts those sublists, and then merges them back together in ascending order.
+
+Why It Fits This Problem
+Efficient for sorting growing datasets.
+Stable sorting algorithm, preserving the order of records with identical timestamps.
+Easy to visualize due to its splitting and merging steps.
+Works well for educational demonstrations of sorting techniques.
+Maintains an organized submission queue whenever new records are added.
+
+Problem Breakdown & Computational Thinking
+
+The goal of this project is to manage a queue of student assignment submissions and automatically maintain chronological order whenever a new submission is added.
+
+To solve this problem, the four pillars of computational thinking were applied.
+
+Flowchart
++--------------------+
+|      Start         |
++--------------------+
+          |
+          v
++--------------------+
+|  Add Submission    |
++--------------------+
+          |
+          v
++--------------------+
+| Store Submission   |
++--------------------+
+          |
+          v
++--------------------+
+| Execute Merge Sort |
++--------------------+
+          |
+          v
++--------------------+
+|   Record Steps     |
++--------------------+
+          |
+          v
++--------------------+
+| Show Visualization |
++--------------------+
+          |
+          v
++--------------------+
+| Display Final      |
+|   Sorted Queue     |
++--------------------+
+          |
+          v
++--------------------+
+|       End          |
++--------------------+
+The Four Pillars of Computational Thinking
+1. Decomposition
+
+Break the problem into smaller tasks:
+
+Create submission records.
+Store submissions in a queue.
+Sort the queue using Merge Sort.
+Record Merge Sort operations.
+Display sorting visualization and final output.
+2. Pattern Recognition
+
+Identify repeating actions during sorting:
+
+Repeated splitting of the submission list.
+Repeated timestamp comparisons.
+Repeated merging of sorted sublists.
+Continuous reordering after new submissions are added.
+3. Abstraction
+
+Focus only on information necessary for sorting:
+
+Important Data
+
+Student ID
+Submission Timestamp
+File Name
+
+Ignored Data
+
+Student Name
+Course Section
+Email Address
+Assignment Description
+File Size
+
+Only the timestamp is used by Merge Sort to determine order.
+
+4. Algorithm Design
+Input Stage
+
+User clicks Add Submission.
+
+The system generates a new record containing:
+
+Student ID
+Timestamp
+File Name
+Processing Stage
+
+The application:
+
+Stores the submission.
+Runs Merge Sort.
+Splits the list recursively.
+Compares timestamps.
+Merges sorted sublists.
+Records sorting steps.
+Output Stage
+
+The user sees:
+
+Original queue
+Merge Sort visualization
+Sorting process
+Final sorted queue
+Steps to Run (Local)
+1. Clone the Repository
+git clone https://github.com/yourusername/submission-queue-manager.git
+cd submission-queue-manager
+2. Create a Virtual Environment (Optional)
+python -m venv venv
+
+Activate:
+
+Windows
+
+venv\Scripts\activate
+
+Mac/Linux
+
+source venv/bin/activate
+3. Install Dependencies
+pip install -r requirements.txt
+4. Run the Application
+python app.py
+5. Open Browser
+
+
+
 # Project-1
 pip install gradio
 import gradio as gr
