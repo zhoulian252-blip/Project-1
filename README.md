@@ -501,6 +501,125 @@ The program will:
    <img width="770" height="312" alt="Screenshot 2026-12-11 191415" src="https://github.com/user-attachments/assets/223cbd98-d8f4-4b10-96b9-43c1a9b2bdf2" />
    <img width="758" height="430" alt="Screenshot 2026-12-11 191426" src="https://github.com/user-attachments/assets/9cd40106-0ed4-4eec-b44b-a0c171082333" />
    <img width="444" height="440" alt="Screenshot 2026-12-11 191435" src="https://github.com/user-attachments/assets/7c536e33-bbc1-492d-be71-3ce618e40400" />
+# -----------------------------------
+# Code that worked without Gradio 
+# -----------------------------------
+# Store submissions
+submissions = []
+
+
+# -----------------------------
+# Merge Function
+# -----------------------------
+def merge(left, right):
+    merged = []
+
+    i = 0
+    j = 0
+
+    while i < len(left) and j < len(right):
+        if left[i][1] <= right[j][1]:
+            merged.append(left[i])
+            i += 1
+        else:
+            merged.append(right[j])
+            j += 1
+
+    while i < len(left):
+        merged.append(left[i])
+        i += 1
+
+    while j < len(right):
+        merged.append(right[j])
+        j += 1
+
+    return merged
+
+
+# -----------------------------
+# Merge Sort
+# -----------------------------
+def merge_sort(data):
+    if len(data) <= 1:
+        return data
+
+    middle = len(data) // 2
+
+    left = merge_sort(data[:middle])
+    right = merge_sort(data[middle:])
+
+    return merge(left, right)
+
+
+# -----------------------------
+# Display Queue
+# -----------------------------
+def display_queue():
+    if len(submissions) == 0:
+        print("\nNo submissions.")
+        return
+
+    print("\nOrdered Submission Queue")
+    print("-" * 50)
+
+    for student in submissions:
+        print(
+            f"Student ID: {student[0]} | "
+            f"Time: {student[1]} | "
+            f"File: {student[2]}"
+        )
+
+
+# -----------------------------
+# Add Submission
+# -----------------------------
+def add_submission():
+    student_id = input("Enter Student ID: ")
+    submission_time = input("Enter Submission Time (HHMMSS): ")
+    file_name = input("Enter File Name: ")
+
+    if not submission_time.isdigit():
+        print("Invalid time. Numbers only.")
+        return
+
+    submissions.append([
+        student_id,
+        int(submission_time),
+        file_name
+    ])
+
+    sorted_list = merge_sort(submissions.copy())
+
+    submissions.clear()
+    submissions.extend(sorted_list)
+
+    print("\nSubmission added successfully!")
+
+
+# -----------------------------
+# Main Menu
+# -----------------------------
+while True:
+    print("\n=== Submission Queue Manager ===")
+    print("1. Add Submission")
+    print("2. View Queue")
+    print("3. Exit")
+
+    choice = input("Enter choice: ")
+
+    if choice == "1":
+        add_submission()
+
+    elif choice == "2":
+        display_queue()
+
+    elif choice == "3":
+        print("Program exited.")
+        break
+
+    else:
+        print("Invalid choice.")
+   
 
    ## Author & Acknowledgment**
    Lian Zhou, Gemini, Copilot 
