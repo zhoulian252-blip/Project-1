@@ -186,6 +186,67 @@ The user can clearly observe how the algorithm transforms an unordered list into
 |        End         |
 +--------------------+
 
+## How to Run
+
+### 1. Download the Project
+
+Download the ZIP file from GitHub and extract it.
+
+### 2. Open a Terminal
+
+Open Command Prompt, PowerShell, or Terminal and navigate to the project folder.
+
+Example:
+
+```bash
+cd SubmissionQueueManager
+```
+
+### 3. Run the Program
+
+```bash
+python main.py
+```
+
+### 4. Use the Menu
+
+Choose one of the following options:
+
+```text
+1. Add Submission
+2. View Queue
+3. Exit
+```
+
+### Example
+
+```text
+Enter Student ID: S001
+Enter Submission Time (HHMMSS): 093000
+Enter File Name: report.pdf
+```
+
+The program will automatically sort submissions by submission time using Merge Sort.
+
+## Requirements
+
+- Python 3.x installed
+
+No additional libraries are required.
+
+## User Guide
+
+### Add Submission
+Enter:
+- Student ID
+- Submission Time (HHMMSS)
+- File Name
+
+### View Queue
+Displays all submissions sorted from earliest to latest submission time.
+
+### Exit
+Closes the program.
 
 # Project-1
 pip install gradio
