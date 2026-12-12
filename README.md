@@ -74,6 +74,7 @@ Store submissions in a queue.
 Sort the queue using Merge Sort.
 Record Merge Sort operations.
 Display sorting visualization and final output.
+
 2. Pattern Recognition
 
 Identify repeating actions during sorting:
@@ -82,6 +83,7 @@ Repeated splitting of the submission list.
 Repeated timestamp comparisons.
 Repeated merging of sorted sublists.
 Continuous reordering after new submissions are added.
+
 3. Abstraction
 
 Focus only on information necessary for sorting:
