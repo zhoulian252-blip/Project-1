@@ -19,6 +19,7 @@ Works well for educational demonstrations of sorting techniques.
 Maintains an organized submission queue whenever new records are added.
 
 Problem Breakdown & Computational Thinking
+
 The goal of this project is to manage a queue of student assignment submissions and keep the queue sorted according to the time each assignment was submitted. Whenever a new submission is added, the application must reorder the queue so that the earliest submission appears first and the latest submission appears last.
 To solve this problem, I used the computational thinking process: decomposition, pattern recognition, abstraction, and algorithm design.
 1. Decomposition
