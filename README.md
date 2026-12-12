@@ -184,8 +184,6 @@ The user can clearly observe how the algorithm transforms an unordered list into
 +--------------------+
 
 
-
-
 # Project-1
 pip install gradio
 import gradio as gr
