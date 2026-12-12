@@ -1,6 +1,7 @@
 Readme:
 Project Title:
-Submission Queue Manager Using Merge Sort Visualization
+Submission Queue Manager 
+Algorithm Using Merge Sort Visualization
 
 Chosen Problem:
 This application manages a queue of student assignment submissions. Each submission contains a student ID, submission timestamp, and file name. Whenever a new submission is added, the queue is automatically reordered using Merge Sort so that submissions remain sorted by submission time.
