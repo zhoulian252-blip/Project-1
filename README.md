@@ -501,9 +501,12 @@ The program will:
    <img width="770" height="312" alt="Screenshot 2026-12-11 191415" src="https://github.com/user-attachments/assets/223cbd98-d8f4-4b10-96b9-43c1a9b2bdf2" />
    <img width="758" height="430" alt="Screenshot 2026-12-11 191426" src="https://github.com/user-attachments/assets/9cd40106-0ed4-4eec-b44b-a0c171082333" />
    <img width="444" height="440" alt="Screenshot 2026-12-11 191435" src="https://github.com/user-attachments/assets/7c536e33-bbc1-492d-be71-3ce618e40400" />
+   
 # -----------------------------------
 # Code that worked without Gradio 
 # -----------------------------------
+
+
 # Store submissions
 submissions = []
 
