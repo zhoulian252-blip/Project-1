@@ -19,19 +19,137 @@ Works well for educational demonstrations of sorting techniques.
 Maintains an organized submission queue whenever new records are added.
 
 Problem Breakdown & Computational Thinking
+The goal of this project is to manage a queue of student assignment submissions and keep the queue sorted according to the time each assignment was submitted. Whenever a new submission is added, the application must reorder the queue so that the earliest submission appears first and the latest submission appears last.
+To solve this problem, I used the computational thinking process: decomposition, pattern recognition, abstraction, and algorithm design.
+1. Decomposition
+Decomposition means breaking a large problem into smaller, manageable parts.
+Instead of trying to build the entire application at once, I divided the project into several smaller tasks:
+Task 1: Create Submission Records
+Each submission must contain three pieces of information:
+Student ID
+Submission timestamp
+File name
+For example:
+(Student001, 2026-10-15 18:30:45, assignment1.pdf)
+Task 2: Store Submissions
+The application needs a place to store all submissions as they are added.
+A Python list is used to store the records:
+submissions = []
+Whenever a new submission is generated, it is appended to this list.
+Task 3: Sort the Queue
+After a new submission is added, the list may no longer be in chronological order.
+The application must:
+Compare submission times.
+Rearrange the records.
+Produce a correctly ordered queue.
+Merge Sort is used to perform this task.
+Task 4: Record Sorting Steps
+Because this project focuses on visualization, the application must not only sort the data but also record the steps performed by Merge Sort.
+Examples include:
+Splitting the list
+Comparing elements
+Merging smaller lists
+These steps are stored and displayed to the user.
+Task 5: Display Results
+The application must present:
+The original queue
+Merge Sort actions
+The final sorted queue
+This allows the user to follow the entire process visually.
+2. Pattern Recognition
+Pattern recognition means identifying actions that repeat throughout the problem.
+When analyzing Merge Sort, several repeating patterns appear.
+Repeated Splitting
+The algorithm repeatedly divides a list into two smaller halves.
+For example:
+[5, 3, 8, 1]
+becomes
+[5, 3]
+[8, 1]
+and then
+[5] [3] [8] [1]
+This pattern continues until only single-element lists remain.
 
-The goal of this project is to manage a queue of student assignment submissions and automatically maintain chronological order whenever a new submission is added.
+Repeated Comparisons
+When merging lists back together, the algorithm repeatedly compares timestamps.
+For example:
+18:02:00
+18:05:00
+The earlier timestamp is placed into the sorted result first.
+This comparison process happens many times throughout the algorithm.
 
-To solve this problem, the four pillars of computational thinking were applied.
+Repeated Merging
+After comparisons are completed, the algorithm repeatedly combines sorted sublists into larger sorted lists.
+For example:
+[1]
+[3]
+becomes
+[1,3]
+This process continues until the entire queue is sorted.
+Recognizing these repeating actions helps simplify the implementation of the algorithm.
 
-Flowchart
+3. Abstraction
+Abstraction means focusing only on the important information and ignoring unnecessary details.
+In a real submission system, there could be many additional pieces of information:
+Student name
+Course section
+Email address
+Assignment description
+File size
+However, these details do not affect the sorting process.
+The only information needed for Merge Sort is:
+Student ID
+Submission time
+File name
+The algorithm only uses the submission time when comparing records.
+
+Information Shown to the User
+The visualization displays:
+Submission records
+Queue order
+Merge Sort splitting
+Merge Sort merging
+Final sorted result
+
+Information Hidden From the User
+The following details are not displayed:
+Recursive function calls
+Python memory usage
+Internal variables
+Low-level implementation details
+These details are unnecessary for understanding how the algorithm works and would make the visualization more difficult to follow.
+
+4. Algorithm Design
+Algorithm design explains how information flows through the application from input to output.
+Input Stage
+The user clicks the "Add Submission" button.
+A new submission is generated containing:
+Student ID
+Timestamp
+File Name
+The record is added to the submissions list.
+
+Processing Stage
+After the new submission is added:
+Merge Sort is executed.
+The list is recursively divided into smaller sublists.
+Timestamps are compared.
+Smaller sorted lists are merged.
+Every major sorting step is recorded.
+
+Output Stage
+The application displays:
+Current submission queue
+Merge Sort visualization
+Final sorted queue
+The user can clearly observe how the algorithm transforms an unordered list into a correctly ordered queue.
 +--------------------+
-|      Start         |
+|       Start        |
 +--------------------+
           |
           v
 +--------------------+
-|  Add Submission    |
+| Add Submission     |
 +--------------------+
           |
           v
@@ -46,7 +164,7 @@ Flowchart
           |
           v
 +--------------------+
-|   Record Steps     |
+| Record Steps       |
 +--------------------+
           |
           v
@@ -57,81 +175,15 @@ Flowchart
           v
 +--------------------+
 | Display Final      |
-|   Sorted Queue     |
+| Sorted Queue       |
 +--------------------+
           |
           v
 +--------------------+
-|       End          |
+|        End         |
 +--------------------+
-The Four Pillars of Computational Thinking
-1. Decomposition
 
-Break the problem into smaller tasks:
 
-Create submission records.
-Store submissions in a queue.
-Sort the queue using Merge Sort.
-Record Merge Sort operations.
-Display sorting visualization and final output.
-
-2. Pattern Recognition
-
-Identify repeating actions during sorting:
-
-Repeated splitting of the submission list.
-Repeated timestamp comparisons.
-Repeated merging of sorted sublists.
-Continuous reordering after new submissions are added.
-
-3. Abstraction
-
-Focus only on information necessary for sorting:
-
-Important Data
-
-Student ID
-Submission Timestamp
-File Name
-
-Ignored Data
-
-Student Name
-Course Section
-Email Address
-Assignment Description
-File Size
-
-Only the timestamp is used by Merge Sort to determine order.
-
-4. Algorithm Design
-Input Stage
-
-User clicks Add Submission.
-
-The system generates a new record containing:
-
-Student ID
-Timestamp
-File Name
-Processing Stage
-
-The application:
-
-Stores the submission.
-Runs Merge Sort.
-Splits the list recursively.
-Compares timestamps.
-Merges sorted sublists.
-Records sorting steps.
-Output Stage
-
-The user sees:
-
-Original queue
-Merge Sort visualization
-Sorting process
-Final sorted queue
 
 
 # Project-1
