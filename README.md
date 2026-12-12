@@ -12,7 +12,8 @@ I chose Merge Sort because it is an efficient divide-and-conquer sorting algorit
 
 Merge Sort repeatedly splits a list into smaller sublists, sorts those sublists, and then merges them back together in ascending order.
 
-Why It Fits This Problem
+Why It Fits This Problem?
+
 Efficient for sorting growing datasets.
 Stable sorting algorithm, preserving the order of records with identical timestamps.
 Easy to visualize due to its splitting and merging steps.
